@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeless Watches - Product Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header-section">
+        <div class="product-name">
+            <h2>TIMELESS WATCHES</h2>
+        </div>
+
+        <div class="search-section">
+            <input type="search" class="search-bar" placeholder="Search products...">
+            <span class="search-logo">🔍</span>
+        </div>
+
+        <nav class="header-iteams">
+            <button>Shop</button>
+            <button>New Arrivals</button>
+            <button>Brands</button>
+            <button>About</button>
+            <button>Contact</button>
+        </nav>
+
+        <button id="menu-open-button" class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-menu">&times;</button>
+            <a href="#">Shop</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </header>
+
+    <section class="main-section">
+        <div class="product-image-container">
+            <div class="image-container">
+                <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/1.jpg?5491"
+                    class="product-image" id="top-Img" alt="Elegant Luxury Watch">
+            </div>
+
+            <div class="sub-product-image-container">
+                <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/2.jpg?5491"
+                    alt="Watch side view" class="thumbnail active">
+                <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/5.jpg?5491"
+                    alt="Watch on wrist" class="thumbnail">
+                <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/7.jpg?5491"
+                    alt="Watch close-up" class="thumbnail">
+                <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/4.jpg?5491"
+                    alt="Watch packaging" class="thumbnail">
+                <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/3.jpg?5491"
+                    alt="Watch back view" class="thumbnail">
+            </div>
+        </div>
+
+        <div class="product-details-container">
+            <div class="details-containe">
+                <h2 class="watch-type">Elegant Luxury Watch</h2>
+                <span class="company">PRESTIGE TIME CO.</span>
+
+                <div class="price-container">
+                    <span class="price">$499.99</span>
+                    <span class="without-discount">$799.99</span>
+                    <span class="discount">38% OFF</span>
+                </div>
+
+                <p class="info">
+                    This luxurious timepiece combines elegance with precision craftsmanship.
+                    Perfect for formal occasions or everyday wear, it features premium materials
+                    and impeccable design.
+                </p>
+
+                <div class="rating-details">
+                    <div class="stars-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="reviews">Rated 4.8/5 (256 reviews)</div>
+                </div>
+
+                <div class="no-of-order">
+                    <button class="sub" id="sub">-</button>
+                    <span class="numbers" id="numbers">0</span>
+                    <button class="add" id="add">+</button>
+                </div>
+
+                <div class="add-to-bag-button">
+                    <button class="addToBag" id="addToBag">
+                        <i class="fas fa-shopping-bag"></i> Add To Bag
+                    </button>
+                </div>
+
+                <div class="offer-info">
+                    <h2>Limited-Time Offer!</h2>
+                    <p>Get an additional 10% off your first purchase when you sign up for our newsletter.</p>
+                    <div class="signup-button">
+                        <button class="signup">Sign Up Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        Item added to cart!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
